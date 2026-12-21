@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Messaging.Kafka/Messaging.Kafka.csproj" />
+  <Project Path="MTPTelegram/MTPTelegram.csproj" Id="cae1807d-2303-49d8-902e-03438a5dbf67" />
+  <Project Path="THRWorkerService/THRWorkerService.csproj" />
+</Solution>

@@ -1,0 +1,16 @@
+.env
+!.env.example
+
+[Bb]in/
+[Oo]bj/
+node_modules/
+frontend/dist/
+
+.vs/
+.vscode/
+.idea/
+*.local
+*.user
+*.suo
+*.log
+*.sln.docstates

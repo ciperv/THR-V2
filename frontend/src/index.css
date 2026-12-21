@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #000000;
+  }
+
+  body {
+    color: #e4e4e7;
+    font-family: 'Geist', 'Inter', ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: #fafafa;
+    color: #09090b;
+  }
+}
+
+/* Thin monochrome scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #27272a transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background-color: #1e1e22;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #323238;
+}
+
+/* Strip number-input spinners for a clean mono look */
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+/* View transition */
+@keyframes view-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@layer utilities {
+  .view-enter {
+    animation: view-in 240ms ease both;
+  }
+}
+
+/* Fresh event flash at the top of the live stream */
+@keyframes log-enter {
+  from {
+    background-color: #141417;
+  }
+  to {
+    background-color: transparent;
+  }
+}
+@layer utilities {
+  .log-enter {
+    animation: log-enter 1.4s ease-out both;
+  }
+}
