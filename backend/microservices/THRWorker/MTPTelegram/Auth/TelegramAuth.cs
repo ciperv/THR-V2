@@ -8,10 +8,10 @@ namespace MTPTelegram.Auth
 {
 	public class TelegramAuth
 	{
-		private readonly StartConfig _startConfig;
+		private readonly StartConfigDTO _startConfig;
 		private readonly TelegramAuthSession _authSession;
 
-		public TelegramAuth(StartConfig startConfig, TelegramAuthSession authSession)
+		public TelegramAuth(StartConfigDTO startConfig, TelegramAuthSession authSession)
 		{
 			_startConfig = startConfig;
 			_authSession = authSession;

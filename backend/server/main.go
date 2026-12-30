@@ -37,7 +37,6 @@ func corsMiddleware(next http.Handler) http.Handler {
 
 func main() {
 	mux := http.NewServeMux()
-	mux.HandleFunc("POST /hello", HelloWorld)
 	mux.HandleFunc("POST /api/worker/", handlers.WorkerHandler)
 	mux.HandleFunc("GET /api/worker/", handlers.WorkerHandler)
 
@@ -71,6 +70,6 @@ func main() {
 	}
 }
 
-func HelloWorld(w http.ResponseWriter, r *http.Request) {
-	fmt.Fprintln(w, "Hello World!")
-}
+// func HelloWorld(w http.ResponseWriter, r *http.Request) {
+// 	fmt.Fprintln(w, "Hello World!")
+// }
